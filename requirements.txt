@@ -1,0 +1,7 @@
+torch
+torchvision
+timm
+faiss-cpu
+opencv-python
+tqdm
+numpy
